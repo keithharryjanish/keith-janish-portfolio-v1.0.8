@@ -7,9 +7,9 @@ A complete responsive portfolio built with **plain JavaScript, CSS, npm, and Vit
 
 ## Firebase project addition (October 2026)
 
-Firebase is registered first in `src/content/projects.js` and appears at `/projects/firebase/`. Its full project case study is editable in `src/content/projects/firebase.js`. The original supplied thumbnail is `public/media/projects/firebase/thumbnail.png`; the supplied H.264/AAC trailer is `public/media/projects/firebase/trailer.mp4`. The trailer is hosted by the same site and plays in an HTML5 player after the visitor presses Play. The video has `preload="none"` and uses the Firebase artwork as a poster to avoid eagerly transferring its ~22.3 MiB payload. No public playable build URL was supplied, so no play/build link was invented.
+Firebase is registered first in `src/content/projects.js` and appears at `/projects/firebase/`. Its full project case study is editable in `src/content/projects/firebase.js`. The original supplied thumbnail is `public/media/projects/firebase/thumbnail.png`; the supplied H.264/AAC trailer is `public/media/projects/firebase/trailer.mp4`. The trailer is hosted by the same site and plays in an HTML5 player after the visitor presses Play. The video has `preload="none"` and uses the Firebase artwork as a poster to avoid eagerly transferring its ~22.3 MiB payload. The project page links to the public Steam store listing.
 
-At present Cloudflare Workers' 25 MiB per-file static asset limit accommodates the supplied 22.3 MiB trailer. If that limit changes or the video grows, move the MP4 to dedicated media hosting and update `video.src` in the Firebase project file. The project case study describes ongoing development, not a finished public release.
+At present Cloudflare Workers' 25 MiB per-file static asset limit accommodates the supplied 22.3 MiB trailer. If that limit changes or the video grows, move the MP4 to dedicated media hosting and update `video.src` in the Firebase project file. The project case study describes the released game and ongoing post-launch support.
 
 ## Start locally (Windows, macOS, or Linux)
 

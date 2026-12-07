@@ -5,7 +5,7 @@ export default {
     slug: 'firebase',
     title: 'Firebase',
     shortTitle: 'Firebase',
-    status: 'In development',
+    status: 'Released',
     engine: 'Unreal Engine 5.4',
     language: 'C++',
     kind: 'Team-developed FPS project',
@@ -13,15 +13,15 @@ export default {
     platform: 'Windows PC',
     role: 'Senior Programmer',
     summary: 'Hold the line at Firebase Hammer through an escalating battle for survival.',
-    description: 'A team-developed Vietnam War-era first-person defense game set during the Tet Offensive, built in Unreal Engine 5.4 with C++.',
+    description: 'A team-developed Vietnam War-era first-person defense game set during the Tet Offensive, built in Unreal Engine 5.4 with C++ and available now on Steam.',
     overview: 'Firebase puts the player in the boots of a soldier defending Firebase Hammer during the Tet Offensive. Enemy forces escalate from riflemen to RPG teams, heavy machine guns, mortar crews, and armored vehicles. Between attacks, the player must manage ammunition, repair their tactical position, and prepare for the next assault, while friendly soldiers and limited fire support help keep the base standing.',
     image: '/media/projects/firebase/thumbnail.png',
     imageAlt: 'Firebase title over an in-engine view of Firebase Hammer, with sandbag defenses, a watchtower, and a helicopter',
-    availability: 'In development; project trailer available',
+    availability: 'Available now on Steam (Windows PC)',
     heroImage: null,
     heroImageAlt: '',
     gallery: [],
-    links: [],
+    links: [{label: 'Buy on Steam', url: 'https://store.steampowered.com/app/4844190/Firebase/', primary: true}],
     video: {
         type: 'file',
         src: '/media/projects/firebase/trailer.mp4',
@@ -30,7 +30,7 @@ export default {
     },
     tags,
     facts: [
-        ['Project type', 'Collaborative team project in development'],
+        ['Project type', 'Released collaborative commercial game'],
         ['Setting', 'Vietnam War / Tet Offensive'],
         ['Camera', 'First-person'],
         ['Core loop', 'Defend, resupply, prepare, survive'],
@@ -79,7 +79,7 @@ export default {
         'Wave logic coordinates enemy composition, combat pacing, and transitions into preparation periods.',
         'Player systems combine first-person weapon handling, ammunition inventory, tactical support interactions, and saving between waves.',
         'The game is a team production. My contribution focuses on C++ gameplay programming; design, art, animation, rigging, VFX, and voice work involve other credited contributors.',
-        'The project remains in active development; the trailer shows the project rather than indicating a publicly released build.'
+        'Firebase has been publicly released on Steam, with post-launch improvements focused on performance, stability, and gameplay polish.'
     ],
     focus: 'As Senior Programmer, my focus is building and integrating C++ gameplay systems: AI behavior, weapons, wave progression, logistics, fire support, and persistence. I work alongside designers, programmers, artists, animators, and VFX contributors; the finished game reflects the work of the full team.',
     developers: [
